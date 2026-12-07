@@ -460,6 +460,46 @@ main { flex: 1; }
 .payment-diagram .diagram-memo { max-width: 36%; }
 .payment-diagram .diagram-sender { max-width: 37%; }
 .payment-diagram .diagram-recipient { max-width: 46%; }
+.page-content[data-page="scheduling"] .page-title h1 {
+  font-family: inherit;
+}
+.schedule-intro {
+  max-width: 880px;
+  margin: 0 auto 32px;
+}
+.page-content .schedule-day {
+  max-width: 880px;
+  margin: 0 auto 28px;
+}
+.page-content .schedule-day h2 {
+  margin: 0 0 16px;
+  text-align: center;
+  color: var(--cmm-burgundy);
+  font-family: inherit;
+  font-size: clamp(22px, 3vw, 30px);
+}
+.schedule-table {
+  overflow: hidden;
+  border: 1px solid var(--cmm-border);
+  border-radius: 10px;
+}
+.page-content .schedule-table table {
+  table-layout: fixed;
+  text-align: center;
+  font: 500 clamp(13px, 1.8vw, 16px)/1.45 var(--serif);
+}
+.schedule-table thead th:first-child { width: 23%; }
+.schedule-table thead th:nth-child(2) { width: 35%; }
+.page-content .schedule-table :is(th, td) {
+  padding: clamp(7px, 1.5vw, 16px);
+  min-width: 0;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+.page-content .schedule-table thead th { background: var(--cmm-red); }
+.page-content .schedule-table tbody tr :is(th, td) { background: var(--cmm-paper); }
+.page-content .schedule-table tbody tr > * + * { border-left: 1px solid var(--cmm-border); }
+.page-content .schedule-table tbody tr:last-child > * { border-bottom: 0; }
 @media(max-width:650px) {
   .page-title { padding: 40px 20px 28px; }
   .page-body { padding-top: 28px; }
