@@ -76,6 +76,15 @@
 /* Shared header and desktop navigation. */
 .site-header{background:var(--cmm-red);border-top:0;border-bottom:16px solid var(--cmm-cream)}
 .site-header:has(+ .home-content){border-bottom:0}
+@media screen {
+  html { scroll-padding-top: 128px; }
+  .site-header { position: sticky; top: 0; }
+  .skip-link:focus { position: fixed; }
+}
+@media screen and (max-width: 1180px) {
+  html { scroll-padding-top: 104px; }
+  .site-header nav.is-open { max-height: calc(100dvh - 120px); overflow-y: auto; }
+}
 .header-inner{max-width:1920px;min-height:100px;padding:14px 32px;gap:48px}
 .brand{gap:0}
 .brand img{display:block;width:160px;height:auto}
